@@ -1,0 +1,250 @@
+/* Reset CSS */
+body, h1, p, table, th, td, input, button {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  /* Body Styling */
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+  }
+
+  /* Container Styling */
+  .container {
+    width: 90%;
+    max-width: 1020px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  /* Heading */
+  .container h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 24px;
+    color: #555;
+  }
+
+  /* Navigation Styling */
+.nav {
+    margin-bottom: 20px;
+    border-top: 1px solid #ebebeb;
+    border-bottom: 1px solid #ebebeb;
+    /* border-radius: 5px; */
+    padding: 0px 10px;
+}
+
+.nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px; /* Spacing between menu items */
+}
+
+.nav ul li {
+    display: inline;
+}
+
+.nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    padding: 8px 16px;
+    border-radius: 5px;
+    background-color: #1b4c7c;
+    transition: background-color 0.3s;
+}
+
+.nav ul li a:hover {
+    background-color: #555; /* Darker blue for hover */
+    color: #fff;
+}
+
+/* Subheading Styling */
+h3 {
+    margin-top: 20px;
+    font-size: 20px;
+    color: #555;
+}
+
+  /* Form Styling */
+  form {
+    /* margin-bottom: 20px; */
+  }
+
+  .form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+  }
+
+  label {
+    margin-bottom: 5px;
+    font-weight: bold;
+  }
+
+  input, select{
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+  }
+
+
+  .tombol {
+    background-color: #1b4c7c;
+    color: #fff;
+    padding: 6px 6px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    text-decoration:none;
+  }
+
+  .tombol:hover {
+    background-color: #2071c2;
+  }
+
+  /* Table Styling */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+  }
+
+  thead {
+    background-color: #1b4c7c;
+    color: #fff;
+  }
+
+  th, td {
+    padding: 10px;
+    text-align: left;
+    border: 1px solid #ddd;
+  }
+
+  tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+  }
+
+  tbody tr:hover {
+    background-color: #f1f1f1;
+  }
+
+
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        label {
+            font-size: 14px;
+            color: #555;
+        }
+
+        input[type="text"] {
+            width: 100%;
+            padding: 12px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            outline: none;
+            transition: 0.2s;
+        }
+
+        input[type="text"]:focus {
+            border-color: #0066ff;
+            box-shadow: 0 0 4px rgba(0,102,255,0.4);
+        }
+
+        .btn-submit {
+            width: 100%;
+            background: #0066ff;
+            border: none;
+            padding: 12px;
+            border-radius: 6px;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .btn-submit:hover {
+            background: #004ad1;
+        }
+
+        .alert-success {
+            background: #d4edda;
+            padding: 10px;
+            border-radius: 6px;
+            color: #155724;
+            margin-bottom: 10px;
+        }
+        
+        small {
+            color: red;
+        }
+
+  .footer{
+    margin-top:10px;
+    border-top: 1px solid #ebebeb;
+    padding: 10px;
+    text-align:center;
+    font-size:75%;
+    font-style: italic;
+  }
+
+  /* alert global */
+
+.alert-success {
+    padding: 12px 18px;
+    background: #38c172;
+    color: white;
+    border-radius: 6px;
+    margin-bottom: 12px;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-width: 200px;
+    max-width: 400px;
+    animation: fadeIn 0.3s ease;
+}
+
+.close-alert {
+    cursor: pointer;
+    font-weight: bold;
+    margin-left: 15px;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-4px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+
+
+/* tombol simple */
+.tombol {
+  display:inline-block;
+  padding:6px 10px;
+  border-radius:6px;
+  text-decoration:none;
+  border:1px solid #333;
+  margin-right:6px;
+}
+
